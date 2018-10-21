@@ -18,6 +18,11 @@ Welcome to the readyCI Wiki
 You'll need to ensure you have java installed. If you're using a Mac we recommend Java SE Development Kit 8u192 from Oracle which you can download here:
 https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
+Remember to ensure your JAVA_HOME environment variable is set. If you've installed JDK8u192 you can use the following command to set it:
+```bash
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_192.jdk/Contents/Home
+```
+
 ### Building ReadyCI from source code
 Download the ReadyCI source code to your computer and navigate to the ReadyCI folder in your terminal.
 Assuming that you have Maven installed, create a jar under the 'target' folder using the following command:
