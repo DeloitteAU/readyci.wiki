@@ -41,9 +41,12 @@ Paths, filenames and target names look great when you use whitespace. However, w
 \* The `pipeline` command-line parameter doesn't handle whitespace well. A work in process :-)
 
 ## How to use ReadyCI
-### Building ReadyCI
-Download ReadyCI to your computer and navigate to the ReadyCI folder in your terminal.
-Assuming that you have Maven installed, create a jar: target/readyci-0.3.jar using the following command:
+### Building ReadyCI from source code
+Ensure you have java installed. If you're using a Mac we recommend Java SE Development Kit 8u191 from Oracle which you can download here:
+https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
+Download the ReadyCI source code to your computer and navigate to the ReadyCI folder in your terminal.
+Assuming that you have Maven installed, create a jar under the 'target' folder using the following command:
 ```bash
 $ mvn install
 ```
