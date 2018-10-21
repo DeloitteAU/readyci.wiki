@@ -15,7 +15,7 @@ Welcome to the readyCI Wiki
 - [Release Notes](#release-notes)
   
 ## How to use ReadyCI
-You'll need to ensure you have java installed. If you're using a Mac we recommend Java SE Development Kit 8u191 from Oracle which you can download here:
+You'll need to ensure you have java installed. If you're using a Mac we recommend Java SE Development Kit 8u192 from Oracle which you can download here:
 https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ### Building ReadyCI from source code
